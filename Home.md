@@ -3,7 +3,7 @@ This page details how to create the JetBot SD card image from scratch.
 
 This is useful in case you want to distribute a modified version of the JetBot SD card image.
 
-Flash SD card by following Getting Started with Jetson Nano Developer Kit.
+Flash SD card by following [Getting Started with Jetson Nano Developer Kit.](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit).
 
 Use the username / password jetbot / jetbot
 Make sure to log in automatically
