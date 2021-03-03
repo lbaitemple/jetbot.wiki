@@ -21,7 +21,7 @@ sudo pip3 install --upgrade numpy
 ```
 Install the pre-built TensorFlow pip wheel by following these instructions
 
-Install the pre-built PyTorch pip wheel we provide for this project.
+Install the [pre-built PyTorch pip wheel](https://forums.developer.nvidia.com/t/pytorch-for-jetson-version-1-7-0-now-available/72048) we provide for this project.
 ```
 wget https://nvidia.box.com/shared/static/3ibazbiwtkl181n95n9em3wtrca7tdzp.whl -O torch-1.5.0-cp36-cp36m-linux_aarch64.whl
 sudo pip3 install torch-1.5.0-cp36-cp36m-linux_aarch64.whl
