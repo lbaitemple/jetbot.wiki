@@ -10,42 +10,48 @@ Make sure to log in automatically
 Insert SD card into Jetson Nano and power on
 
 Enable i2c permissions
-
+```
 sudo usermod -aG i2c $USER
+```
 Install pip and some python dependencies
-
+```
 sudo apt-get update
 sudo apt install python3-pip python3-pil
 sudo pip3 install --upgrade numpy 
+```
 Install the pre-built TensorFlow pip wheel by following these instructions
 
 Install the pre-built PyTorch pip wheel we provide for this project.
-
+```
 sudo pip3 install torch-1.0.0a0+18eef1d-cp36-cp36m-linux_aarch64.whl
 sudo pip3 install torchvision
+```
 Install traitlets (master, to support the unlink() method)
-
-sudo python3 -m pip install git+https://github.com/ipython/traitlets@master
+```
+sudo python3 -m pip install git+https://github.com/ipython/traitlets@4x
+```
 Install jupyter lab
-
+```
 sudo apt install nodejs npm
 sudo pip3 install jupyter jupyterlab
 sudo jupyter labextension install @jupyter-widgets/jupyterlab-manager
 sudo jupyter labextension install @jupyterlab/statusbar
 jupyter lab --generate-config
 jupyter notebook password
+```
 You should then enter the password jetbot (unless you want to use a custom password).
 
 Install this repo
-
+```
 cd
 sudo apt install python3-smbus
 git clone https://github.com/NVIDIA-AI-IOT/jetbot
 cd jetbot
 sudo apt-get install cmake
 sudo python3 setup.py install
+```
 Install jetbot services
-
+```
 cd jetbot/utils
 python3 create_stats_service.py
 sudo mv jetbot_stats.service /etc/systemd/system/jetbot_stats.service
@@ -55,13 +61,16 @@ python3 create_jupyter_service.py
 sudo mv jetbot_jupyter.service /etc/systemd/system/jetbot_jupyter.service
 sudo systemctl enable jetbot_jupyter
 sudo systemctl start jetbot_jupyter
+```
 Make swapfile
-
+```
 sudo fallocate -l 4G /var/swapfile
 sudo chmod 600 /var/swapfile
 sudo mkswap /var/swapfile
 sudo swapon /var/swapfile
 sudo bash -c 'echo "/var/swapfile swap swap defaults 0 0" >> /etc/fstab'
+```
 Copy JetBot notebooks to home directory
-
+```
 cp -r ~/jetbot/notebooks ~/Notebooks
+```
