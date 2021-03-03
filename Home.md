@@ -23,10 +23,23 @@ Install the pre-built TensorFlow pip wheel by following these instructions
 
 Install the [pre-built PyTorch pip wheel](https://forums.developer.nvidia.com/t/pytorch-for-jetson-version-1-7-0-now-available/72048) we provide for this project.
 ```
-wget https://nvidia.box.com/shared/static/3ibazbiwtkl181n95n9em3wtrca7tdzp.whl -O torch-1.5.0-cp36-cp36m-linux_aarch64.whl
-sudo pip3 install torch-1.5.0-cp36-cp36m-linux_aarch64.whl
-sudo pip3 install torchvision
+wget https://nvidia.box.com/shared/static/cs3xn3td6sfgtene6jdvsxlr366m2dhq.whl -O torch-1.7.0-cp36-cp36m-linux_aarch64.whl
+sudo apt-get install python3-pip libopenblas-base libopenmpi-dev 
+pip3 install Cython
+pip3 install numpy torch-1.7.0-cp36-cp36m-linux_aarch64.whl
+
 ```
+Torchvision
+```
+sudo apt-get install libjpeg-dev zlib1g-dev libpython3-dev libavcodec-dev libavformat-dev libswscale-dev
+git clone --branch v0.8.1 https://github.com/pytorch/vision torchvision   # see below for version of torchvision to download
+cd torchvision
+export BUILD_VERSION=0.8.1
+python3 setup.py install --user
+
+
+```
+
 Install traitlets (master, to support the unlink() method)
 ```
 sudo python3 -m pip install git+https://github.com/ipython/traitlets@4x
