@@ -42,7 +42,7 @@ python3 setup.py install --user
 
 Install traitlets (master, to support the unlink() method)
 ```
-sudo python3 -m pip install git+https://github.com/ipython/traitlets@4x
+sudo python3 -m pip install git+https://github.com/ipython/traitlets@4.x
 ```
 Install jupyter lab
 ```
