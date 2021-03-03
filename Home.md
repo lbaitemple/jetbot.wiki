@@ -23,7 +23,8 @@ Install the pre-built TensorFlow pip wheel by following these instructions
 
 Install the pre-built PyTorch pip wheel we provide for this project.
 ```
-sudo pip3 install torch-1.0.0a0+18eef1d-cp36-cp36m-linux_aarch64.whl
+wget https://nvidia.box.com/shared/static/3ibazbiwtkl181n95n9em3wtrca7tdzp.whl -O torch-1.5.0-cp36-cp36m-linux_aarch64.whl
+sudo pip3 install torch-1.5.0-cp36-cp36m-linux_aarch64.whl
 sudo pip3 install torchvision
 ```
 Install traitlets (master, to support the unlink() method)
