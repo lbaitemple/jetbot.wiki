@@ -9,6 +9,9 @@ Use the username / password jetbot / jetbot
 Make sure to log in automatically
 Insert SD card into Jetson Nano and power on
 
+```
+sudo apt update && sudo apt upgrade -y
+```
 Enable i2c permissions
 ```
 sudo usermod -aG i2c $USER
